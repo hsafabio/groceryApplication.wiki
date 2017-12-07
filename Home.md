@@ -1,1 +1,1 @@
-It's a simple microservice API maded from 'Mastering microservices using Java Sprint Boot' of uDemy.
+It's a simple microservice API maded from "Mastering microservices using Java Sprint Boot" of uDemy.
